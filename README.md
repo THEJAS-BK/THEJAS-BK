@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
-
+[![GitHub Streak](https://streak-stats.demolab.com?user=thejas-bk&theme=sakura-x)](https://git.io/streak-stats)
 
 
 ![Hits](https://hits.sh/github.com/thejas-bk.svg?style=for-the-badge&label=Profile%20Views&color=blue)
