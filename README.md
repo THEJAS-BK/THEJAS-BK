@@ -28,6 +28,11 @@
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
+### Tools
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+</p>
+
 [![GitHub Streak](https://streak-stats.demolab.com?user=thejas-bk&theme=sakura-x)](https://git.io/streak-stats)
 
 
